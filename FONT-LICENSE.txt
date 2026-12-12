@@ -1,0 +1,4 @@
+press-start-2p.ttf: "Press Start 2P"
+Copyright 2012 The Press Start 2P Project Authors (cody@zone38.net), with Reserved Font Name "Press Start 2P".
+Licensed under the SIL Open Font License, Version 1.1. Full text and FAQ: https://openfontlicense.org (https://scripts.sil.org/OFL)
+This font is bundled unmodified and is loaded locally (no network request).

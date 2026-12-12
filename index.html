@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- YouTube Playables SDK: must be the first script -->
+<script src="https://www.youtube.com/game_api/v1"></script>
+<title>Coin Canyon</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="c" width="352" height="192" aria-label="Coin Canyon game"></canvas>
+
+  <button id="bMenu" class="btn small menu" type="button" hidden>MENU</button>
+
+  <div id="pad" hidden>
+    <div id="dpad" aria-label="Move">
+      <div class="pb left" id="pbL"><i></i></div>
+      <div class="pb right" id="pbR"><i></i></div>
+    </div>
+    <div id="jump" aria-label="Jump"><span>JUMP</span></div>
+  </div>
+
+  <section id="sTitle" class="screen" hidden>
+    <h1>COIN<br>CANYON</h1>
+    <p class="gold">100 LEVELS</p>
+    <button id="bPlay" class="btn primary" type="button">PLAY</button>
+    <button id="bLevels" class="btn" type="button">LEVELS</button>
+    <div class="row">
+      <button class="btn small tSfx" type="button">SOUND: ON</button>
+      <button class="btn small tMus" type="button">MUSIC: ON</button>
+    </div>
+    <p class="hint">ARROWS OR A/D: MOVE<br>SPACE OR W: JUMP</p>
+  </section>
+
+  <section id="sLevels" class="screen scroll" hidden>
+    <div class="inner">
+      <div class="bar">
+        <button id="bLvBack" class="btn small" type="button">BACK</button>
+        <div class="stat"><span id="lvStars">0</span> STARS<br><span id="lvScore">0</span> PTS</div>
+      </div>
+      <div id="grid"></div>
+    </div>
+  </section>
+
+  <section id="sMenu" class="screen" hidden>
+    <h2>MENU</h2>
+    <button id="bResume" class="btn primary" type="button">RESUME</button>
+    <button id="bRestart" class="btn" type="button">RESTART LEVEL</button>
+    <button id="bMenuLevels" class="btn" type="button">LEVELS</button>
+    <div class="row">
+      <button class="btn small tSfx" type="button">SOUND: ON</button>
+      <button class="btn small tMus" type="button">MUSIC: ON</button>
+    </div>
+  </section>
+
+  <section id="sClear" class="screen" hidden>
+    <h2 class="gold">LEVEL CLEAR!</h2>
+    <p id="clName"></p>
+    <p id="clStars" class="stars"></p>
+    <p id="clScore"></p>
+    <p id="clCoins"></p>
+    <button id="bNext" class="btn primary" type="button">NEXT LEVEL</button>
+    <button id="bRetry1" class="btn" type="button">PLAY AGAIN</button>
+    <button id="bClLevels" class="btn" type="button">LEVELS</button>
+  </section>
+
+  <section id="sFail" class="screen" hidden>
+    <h2 class="red">OUT OF LIVES</h2>
+    <p id="flName"></p>
+    <button id="bRetry2" class="btn primary" type="button">TRY AGAIN</button>
+    <button id="bFlLevels" class="btn" type="button">LEVELS</button>
+  </section>
+
+  <section id="sEnd" class="screen" hidden>
+    <h2 class="gold">YOU DID IT!</h2>
+    <p>ALL 100 LEVELS CLEARED</p>
+    <p id="enStars" class="stars"></p>
+    <p id="enScore"></p>
+    <button id="bEnLevels" class="btn primary" type="button">LEVELS</button>
+    <button id="bEnTitle" class="btn" type="button">TITLE</button>
+  </section>
+</div>
+
+<script src="engine.js"></script>
+<script src="levels.js"></script>
+<script src="render.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
